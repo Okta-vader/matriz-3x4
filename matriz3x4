@@ -1,0 +1,35 @@
+asientos = [[0 for _ in range(4)] for _ in range(4)]
+
+print()
+print("-"*44)
+print("   RESERVA DE ASIENTOS EN SALA DE CINE ")
+print(" 0 = Asiento Libre    1 = Asiento Reservado")
+print("-"*44)
+print()
+print("Ingrese la reserva para la:\n")
+
+for i in range(3):
+    for j in range(4):
+        valor = int(input(f"   Fila [{i+1}] asiento no. [{j+1}]: "))
+        asientos[i][j] = valor
+
+
+print("\n----------------ASIENTOS-----------------")
+
+fila=0
+columna=0
+
+for row in range(3):
+    for col in range(4):
+        columna += 1
+        print(f"       [{columna}]", end="")   
+    print("\n-----------------------------------------")
+    break 
+          
+for i in range(3):
+    fila += 1
+    print(f"Fila {fila}:")
+    for j in range(4):
+        print(f"        {asientos[i][j]}", end=" ")
+    print("")
+print("-----------------------------------------") 
